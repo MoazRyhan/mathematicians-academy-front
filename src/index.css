@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "plyr/dist/plyr.css";
+
+.input {
+  @apply w-full border-2 border-gray-200 rounded-lg px-4 py-2 focus:border-blue-500 focus:ring focus:ring-blue-100 transition;
+}
